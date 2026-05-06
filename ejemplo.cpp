@@ -7,7 +7,9 @@ int main(){
 
 
 //holis
+int febe  = 0;
 
+cout<<"Tu nota es: "<<febe<<endl;
 
     return 0;
 }
